@@ -49,7 +49,6 @@ class CreditsState extends MusicBeatState
 			["Vs. 480 Original Authors"],
 			["MoldyGH",		"moldygh",		"Original Composer and Charter of most songs",					"https://bsky.app/profile/dillonhowland.net",	"54A0FF"],
 			["Alexander Cooper 19",		"ac19",		"Composed both Mealie and Memory",					"https://www.youtube.com/c/alexandercooper19",	"0000FF"],
-			["AadstaPinwheel",		"aadsta",		"Composed/Charted Apprentice and OG",					"https://ko-fi.com/shadowmario",	"FE7FFE"],
 			["Saruky",		"saruky",		"Composed Thunderstorm",					"https://www.youtube.com/@Saruky",	"343DFE"],
 			["Smily",		"smily",		"Composed Unlikely Rivals",					"https://www.youtube.com/channel/UC9EQzfp2ibv8JnP4ZXjwPyg",	"FFFFFF"],
 			["Saster",		"sas",		"Composed Bonedoggle",					"https://www.youtube.com/c/SasterSub0ru",	"343196"],
